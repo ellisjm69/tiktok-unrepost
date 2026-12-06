@@ -1,0 +1,12 @@
+# Your TikTok login session: never commit this
+browser-profile/
+
+# Per-run output
+removed.json
+run.log
+debug/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
